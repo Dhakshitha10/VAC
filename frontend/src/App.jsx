@@ -1,6 +1,6 @@
 import React, { createContext, useState } from 'react'
 import User from './components/User'
-// import State from './hooks/State.jsx'
+//import State from './hooks/State.jsx'
 import Form from './hooks/Form.jsx'
 import { Route, Routes } from 'react-router-dom'
 import Home from '../page/Home.jsx'
@@ -18,6 +18,7 @@ const App = () => {
   const [name,setName]=useState("context")
   return (
     <>
+    <Form/>
     <Navbar/>
     <Routes>
       <Route path = "/" element={<Home/>}/>
@@ -30,10 +31,10 @@ const App = () => {
       <Contact/>
     </userContext.Provider>
      
-    {/* <State />
+     {/* <State />
      {<User name="frist" age={2} skills={["HTML","CSS","MERN","JAVA"]}/>}
-     <div>App</div> */}
-     <Form/>
+     <div>App</div>
+     <Form/> */}
      </>
   )
 }
